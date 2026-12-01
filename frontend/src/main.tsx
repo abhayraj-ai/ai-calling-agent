@@ -57,7 +57,7 @@ function ClerkBackedApp() {
 ReactDOM.createRoot(document.getElementById("root")!).render(
   <React.StrictMode>
     {clerkPublishableKey ? (
-      <ClerkProvider publishableKey={clerkPublishableKey} afterSignOutUrl="/">
+      <ClerkProvider publishableKey={clerkPublishableKey}>
         <ClerkBackedApp />
       </ClerkProvider>
     ) : (

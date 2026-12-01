@@ -1,5 +1,7 @@
 # Voice Concierge Agent
 
+[![CI](https://github.com/abhayraj-ai/ai-calling-agent/actions/workflows/ci.yml/badge.svg)](https://github.com/abhayraj-ai/ai-calling-agent/actions/workflows/ci.yml) [![License](https://img.shields.io/badge/license-PolyForm_Noncommercial-orange.svg)](LICENSE) [![Live demo](https://img.shields.io/badge/demo-live-2ea44f.svg)](https://ai-calling-agent-snowy.vercel.app)
+
 Voice Concierge Agent is a production-oriented MVP for turning natural-language requests into approved outbound calls, structured transcripts, and decision-ready summaries.
 
 Example requests:
@@ -391,3 +393,11 @@ Commercial use is not permitted without a separate written commercial license fr
 - [docs/agent-prompts.md](docs/agent-prompts.md)
 - [docs/twilio-flow.md](docs/twilio-flow.md)
 - [docs/deployment.md](docs/deployment.md)
+
+## Contributing
+
+Contributions are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md) for setup, checks and the pull request workflow, and [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) for community guidelines.
+
+## Security
+
+Please report vulnerabilities privately as described in [SECURITY.md](SECURITY.md).
